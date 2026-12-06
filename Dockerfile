@@ -1,6 +1,7 @@
 # Plain CommonJS/Express app: there is no bundling or compilation step, so a
 # single stage is sufficient. Node 24 is pinned because the app uses the
 # built-in node:sqlite module (package.json requires Node >= 22.5).
+
 FROM node:24.18.0-alpine3.24
 
 ENV NODE_ENV=production \
